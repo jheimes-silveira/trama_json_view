@@ -4,6 +4,8 @@ A modern, fast JSON editor for Flutter.
 **Tree view** and **text view**, search, formatting, and precise bracket error marks.
 Works on **Web**, Android, iOS, macOS, Windows, and Linux.
 
+🇧🇷 [Leia em Português (Brasil)](README_pt_BR.md)
+
 Built and maintained by **Jheime Silveira** as a complement to [`trama_ui`](https://pub.dev/packages/trama_ui).
 
 ## Features
@@ -21,7 +23,7 @@ Built and maintained by **Jheime Silveira** as a complement to [`trama_ui`](http
 
 ```yaml
 dependencies:
-  trama_json_view: ^0.1.0
+  trama_json_view: ^0.1.1
 ```
 
 ```dart

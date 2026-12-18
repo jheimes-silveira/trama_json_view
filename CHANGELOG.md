@@ -1,5 +1,9 @@
 ﻿# Changelog
 
+## 0.1.1
+
+- Documentation: kept `README.md` in English as the main pub.dev README and added a Brazilian Portuguese version in `README_pt_BR.md` with cross-links.
+
 ## 0.1.0
 
 - Initial release.
