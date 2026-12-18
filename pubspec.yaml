@@ -1,0 +1,31 @@
+name: trama_json_view
+description: "A modern JSON editor for Flutter with tree and text views, search, formatting, and precise bracket error marks. Complements trama_ui."
+version: 0.1.0
+homepage: https://github.com/jheimes-silveira/trama_json_view
+repository: https://github.com/jheimes-silveira/trama_json_view
+issue_tracker: https://github.com/jheimes-silveira/trama_json_view/issues
+topics:
+  - json
+  - editor
+  - tree-view
+  - code-editor
+  - widget
+
+environment:
+  sdk: ^3.3.0
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.13.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+
